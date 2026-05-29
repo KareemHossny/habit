@@ -1,0 +1,6 @@
+{
+  "name": "Habitus",
+  "description": "Precision habit tracking with sophisticated dark mode aesthetic, biometric analytics and push notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
